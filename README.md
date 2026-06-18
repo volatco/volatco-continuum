@@ -11,6 +11,9 @@ _Tagline_
 Volatco [explores](HARDWARE.md) a distributed computing architecture built from many low-power asynchronous compute nodes, persistent memory, and serial interconnects. The [design](/DESIGN-INTERSECTION.md) goal is not maximum FLOPS. The [goal](/COST.md) is [persistent](/SALES.md) computation: systems that continue operating, retain state, and recover instantly from interruption.
 
 ## Organization
+
+![image](/image.png)
+
 ```
 volatco-continuum/
 ├── README.md
